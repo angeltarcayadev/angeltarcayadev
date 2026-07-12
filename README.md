@@ -1,4 +1,4 @@
-# Hola, soy Angel Tarcaya 👋
+# Hola, soy Angel Eduardo Tarcaya 👋
 
 ### 🐍 Python Developer Trainee | 🤖 Entusiasta de la Robótica
 
