@@ -20,7 +20,6 @@ Hoy construyo sitios y sistemas web que se usan de verdad, sin frameworks pesado
 
 [![Portafolio](https://img.shields.io/badge/Portafolio-angeltarcaya.vercel.app-E02D2D?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=101010)](https://angeltarcaya.vercel.app)
 [![CV](https://img.shields.io/badge/CV-ver_y_descargar-E02D2D?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=101010)](https://angeltarcaya.vercel.app/cv/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Angel_Tarcaya-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101010)](https://www.linkedin.com/in/TU-USUARIO/)
 [![Email](https://img.shields.io/badge/Email-angeltarcaya.dev@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=101010)](mailto:angeltarcaya.dev@gmail.com)
 
 <!-- LinkedIn: cambiá TU-USUARIO por tu usuario, o borrá esa línea si no tenés -->
